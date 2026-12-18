@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+/secret.js
+/secret.ts
+/deploy.sh
+feishu-backup
+feishu-backup-mac
+feishu-backup.exe
+publish/*
